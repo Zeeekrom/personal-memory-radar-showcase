@@ -2,23 +2,25 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Cross-session memory, full-text history search and scheduled read-only triage with human-gated writes**
+**Connecting personal memory, raw ideas, local knowledge and external intelligence into a compounding creative and execution loop**
 
 ## The idea
 
-When projects span multiple AI coding tools and daily intelligence feeds, context fractures: decisions sit in one tool's log, signals arrive in another, and project backlogs fall behind. Rather than building a custom memory stack from scratch, T7 adopts an existing MIT-licensed agent runtime and focuses on **controlled integration**:
+External news, papers and security advisories arrive every day, while raw personal ideas, project progress and local notes live scattered across tools and folders. Without connecting the two, ideas go stale in note files and external signals stay disconnected from real work.
 
-- **Persistent cross-session memory & FTS search:** index past sessions and curated project summaries locally without uploading private data.
-- **Scheduled read-only triage:** scan intelligence digests and project status files on a timer to draft candidate links and follow-ups.
-- **Strict write boundary:** triage outputs are surfaced as proposals only — **no agent may edit or push a project repository without explicit human approval**.
+Built on top of an existing MIT-licensed agent runtime rather than reinventing the stack, T7 links **personal memory, personal ideas, local assets and external intelligence** into one continuous loop:
+
+- **Bring everything together:** maintain persistent personal/project memory, captured raw ideas and a local indexed knowledge base alongside incoming external digests in one local context.
+- **Collide signals with ideas:** match new external findings against active projects and parked ideas to surface what can unblock a current task, revive an old idea or spark a concrete next deliverable.
+- **Feed back and steer ahead:** write approved outcomes back into personal memory and use current goals or bottlenecks to **steer what external signals the radar looks for next**, keeping the loop compounding (with explicit human confirmation required before modifying any project repository).
 
 ## Early prototype verification
 
-On 4 December 2026, an isolated local prototype loop passed smoke checks across cross-session memory writes, SQLite full-text session search, scheduled cron execution, MCP stdio tool handshakes (15 tools), a local web console and a desktop control panel. Custom extensions for project-level read-only triage are queued next.
+Between 4 and 6 December 2026, the core local memory and retrieval foundation passed verification: cross-session memory injection, SQLite full-text session search plus a 2,000+ document local knowledge index, scheduled execution, MCP memory/knowledge tools, a local web dashboard and a desktop control panel. Completing the full bidirectional loop — idea collision, confirmed write-backs and reverse radar steering — is queued next.
 
 ## Status
 
-Early prototype verified on isolated sandbox data; cross-project read-only triage integration is next, and internal configs/memory stores stay private. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+Core memory and cross-tool sharing foundation verified; bidirectional idea-to-radar loop integration queued next, with private memories, local documents and configs kept offline. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 If you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
 
