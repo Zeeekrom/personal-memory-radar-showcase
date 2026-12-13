@@ -50,7 +50,7 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 
 13 December 2026: the daily brief runs, writing approved items back into projects is live, and the hand-over to T5's AI workers went live the same day. Private memory, the document index, reports and configuration stay offline; there is no code here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
-Extension code and the process write-up are available on request, and if you have run into the same problem, I would like to hear where you got stuck: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com).
+How it is built, how it runs day to day and what comes next are not on this page; they are shared on request, as a short write-up or a live walk-through on a call. Tell me who you are and what you would like to see: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). If you have run into the same problem, I would also like to hear where you got stuck.
 
 Last updated 13 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 

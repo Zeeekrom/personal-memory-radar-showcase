@@ -50,7 +50,7 @@ T7 要做的是一个四层闭环：
 
 2026 年 12 月 13 日：每日简报在跑，批准后写回项目已上线，交给 T5 的 AI 员工当天接通。私有的记忆、资料索引、报告和配置都不公开，这里没有代码。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
-扩展代码和流程说明可约看；你要是碰到过同样的问题，也很想听听你当时卡在哪：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。
+怎么搭的、每天怎么跑、下一步打算，不在这一页；申请后可以给一份简短说明，或者通话时现场演示。私信或邮件里说一下你是谁、想看什么：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。你要是碰到过同样的问题，也很想听听你当时卡在哪。
 
 最后更新于 2026 年 12 月 13 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
 
