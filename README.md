@@ -6,6 +6,10 @@
 
 Each morning one brief arrives: the first half is yesterday's progress across twenty-odd projects, the second half matches external intelligence against those projects and ends with numbered candidate to-dos. Reply "批 3、5" ("approve 3, 5") and by the next morning those two are in the to-do lists of the projects they belong to. Or approve them one by one on the [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase) board: it acts at once, and code work goes straight to an AI worker.
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the project"></a>
+
+**One-page poster**
+
 ## The idea
 
 AI news, papers and security advisories arrive every day, several lines of projects run at once, and ideas and notes are scattered across coding assistants and folders. Kept apart, external signals are forgotten as soon as they are read, and ideas sink once they are written down.

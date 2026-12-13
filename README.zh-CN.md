@@ -6,6 +6,10 @@
 
 现在每天早上一封简报：前半是二十多个项目昨天的进度，后半是外部情报和这些项目的对照，最后列出带编号的候选待办。回一句「批 3、5」，第二天这两条就写进对应项目的待办；也可以在 [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) 的看板上一条条点，点了马上照办，要改代码的直接交给 AI 员工。
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="一页海报（英文）"></a>
+
+**一页海报（英文）**
+
 ## 想法
 
 每天进来大量 AI 动态、论文和安全公告，手上同时推进好几条线的项目，想法和记录又散在几个编程助手和文件夹里。两边不连通，外部情报看完就忘，想法记下就沉底。
