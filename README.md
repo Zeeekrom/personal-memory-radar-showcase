@@ -19,15 +19,6 @@ T7 is a four-layer loop:
 
 The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://github.com/NousResearch/hermes-agent) (memory, full-text search, scheduled jobs and MCP come with it), with skills and scripts added on top.
 
-## How a day runs
-
-- **AI radar, morning and evening**: ten sections (start-ups, published practice from vendors, AI research, Tasmania, AI frontier, X accounts and topic search, prediction markets, other people's digests, practitioner experience). A model keeps or drops each item and tags what it could be used for. Maintained by T7 since 13 December.
-- **Project progress**: a plain script reads each project's work-status file and commits; no model involved.
-- **Triage**: reads every radar issue since the last triage (normally the previous evening's and this morning's), the AI inbox and today's progress, then writes a matching report and candidate to-dos. Every item it cites links back to its source.
-- **Brief**: both parts in one message: 1, project progress; 2, external intelligence triage.
-- **Approval**: reply with "批" and the numbers; the next morning they are added under "planned, not started" in the target project's status file, and the brief that day reports where they went.
-- **Clicking on the board** (since 13 December): each item says beforehand whether it can go into the project and whether T5's AI workers can take it, with the reason if not, so nothing turns out impossible after the click. Items that can be handed over first get a risk precheck from models of two vendors; if both say no, it is locked and I cannot dispatch it either. A click acts at once instead of the next morning.
-
 ## What it has produced
 
 - **5 triage runs, 57 candidate to-dos** (6 to 13 December, 7 to 16 per run), each naming the target project, the radar source, why it matches and what a person must check.
@@ -50,12 +41,6 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 - **The radar stays separate.** It is adapted from the GPL-3.0 open-source project [TrendRadar](https://github.com/sansan0/TrendRadar); merging it in would cut it off from upstream updates and mix GPL code into an all-rights-reserved repository. Kept apart, a failure also stays smaller.
 - **Know before approving.** Anything that cannot be handed over says why, and the risk check comes before my approval, not after the work is done.
 - **Separate from T5.** T7 decides what is worth doing; [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase) is the workshop where AI workers get code tasks done. Memory shared across coding assistants belongs to T7 alone.
-
-## Next
-
-- Let to-dos already in the projects go through the same approve-and-act path.
-- Ideas that come up in web chats (ChatGPT, Gemini) are not fed in yet.
-- The radar's interest list is tuned by hand; the plan is to tune it semi-automatically from the triage's suggestions.
 
 ## Status
 
