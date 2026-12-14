@@ -10,6 +10,8 @@ Each morning one brief arrives: the first half is yesterday's progress across tw
 
 **One-page poster**
 
+> **Reading room (invite only):** fuller design notes, diagrams, data and selected code excerpts. [Sign in with your email →](https://invite.evanh.dev/t7/) · [No invite yet? Request access](https://invite.evanh.dev/request/)
+
 ## The idea
 
 AI news, papers and security advisories arrive every day, several lines of projects run at once, and ideas and notes are scattered across coding assistants and folders. Kept apart, external signals are forgotten as soon as they are read, and ideas sink once they are written down.
