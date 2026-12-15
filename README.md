@@ -35,6 +35,7 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 - **The radar does not quietly lose items**: when the email is too long, items shrink to one line rather than being cut; items the filter drops are archived with the reason (84 in the 13 December trial issue). Triage used to read only the morning issue, so evening issues were never seen; now it picks up where it last stopped.
 - **351 local documents indexed**, rebuilt under the privacy principles below; confidential projects keep only a one-card summary.
 - **First hand-over to AI workers** (13 December): two code to-dos approved in the brief were changed by a worker in the project's copy on T5, I accepted them on the board, and they were pushed that evening. On the same day, of the 13 candidates in the first board list, 2 had already been approved; the other 11 got a risk precheck: 5 cleared by both models, 6 flagged as risky by one and waiting for me, none locked.
+- **One inbox for ideas** (15 December): ideas from four sources (my own notes, AI chats, the radar's 💡 button and the daily triage) now land in one Notion database, and the triage reads it every day. On the first day 20 triage items went in and 48 older ideas moved over from GitHub issues; 9 were merged as duplicates of the same link, and each of the other 39 got a suggested home, a reason and a confidence level. For the first two weeks it only suggests; I decide each one.
 
 ## Boundaries
 
@@ -42,6 +43,7 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 - **Locked when both say no.** Before work reaches an AI worker, models from two vendors each judge whether it touches privacy or compliance, or goes live the moment it is accepted. One "risky" is a warning and I decide; two "no" answers mean I cannot dispatch it either.
 - **External content is untrusted data.** Text from web pages and digests is read and quoted, never followed as instructions.
 - **Privacy**: originals that concern personal identity or other people are not indexed, only summaries; prompts are filtered at the source; scheduled jobs use only model channels I hold an account for, with training turned off. The radar never reads local files: its model sees only public news and the interest list.
+- **The idea inbox sees one page.** The Notion connection can open only that page, not the rest of the workspace. Scripts hold the key and do the reading and writing; the model sees only the text of each entry, and confidential entries never reach it.
 - **When the computer has been off for days**: at most the latest 6 radar issues are caught up, and any left unread are named at the top of the report rather than skipped silently.
 
 ## Judgement calls
@@ -49,14 +51,15 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 - **No home-grown foundation.** Once Hermes Agent turned up, the half-written four-layer prototype was stopped.
 - **The radar stays separate.** It is adapted from the GPL-3.0 open-source project [TrendRadar](https://github.com/sansan0/TrendRadar); merging it in would cut it off from upstream updates and mix GPL code into an all-rights-reserved repository. Kept apart, a failure also stays smaller.
 - **Know before approving.** Anything that cannot be handed over says why, and the risk check comes before my approval, not after the work is done.
+- **Suggest, don't copy.** When I have already said where an idea belongs, the model still gives its own view: if we agree, its confidence goes up; if not, it writes "you chose X, I suggest Y, because…" and both answers stay side by side. Over the first two weeks I count how often each of us was right before letting anything route itself.
 - **Separate from T5.** T7 decides what is worth doing; [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase) is the workshop where AI workers get code tasks done. Memory shared across coding assistants belongs to T7 alone.
 
 ## Status
 
-13 December 2026: the daily brief runs, writing approved items back into projects is live, and the hand-over to T5's AI workers went live the same day. Private memory, the document index, reports and configuration stay offline; there is no code here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
+15 December 2026: the daily brief runs, writing approved items back into projects is live, the hand-over to T5's AI workers went live on 13 December, and the idea inbox joined the daily triage on 15 December. Private memory, the document index, reports and configuration stay offline; there is no code here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
 How it is built, how it runs day to day and what comes next are not on this page; they are shared on request, as a short write-up or a live walk-through on a call. Tell me who you are and what you would like to see: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). If you have run into the same problem, I would also like to hear where you got stuck.
 
-Last updated 13 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+Last updated 15 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 Personal Memory & Intelligence Loop. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
