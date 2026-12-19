@@ -2,9 +2,19 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Every day, match what is new out there against the projects I am running, and act only on what I approve**
+**Every day, match what is new out there against the projects I am running, and act only on what I approve**. **I use it daily**: one user, me.
 
 Each morning one brief arrives: the first half is yesterday's progress across twenty-odd projects, the second half matches external intelligence against those projects and ends with numbered candidate to-dos. Reply "批 3、5" ("approve 3, 5") and by the next morning those two are in the to-do lists of the projects they belong to. Or approve them one by one on the [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase) board: it acts at once, and code work goes straight to an AI worker.
+
+| | |
+|---|---|
+| **Problem** | News, papers and security advisories arrive every day while several projects run at once. Read separately, outside signals are forgotten as soon as they are read, and ideas sink once they are written down. |
+| **What I built** | A daily brief built on the open-source Hermes Agent (MIT; memory, scheduled jobs and tool connections come with it), with my own skills and scripts on top: it compares what is new with each project and lists numbered candidate to-dos, and the ones I approve are written into that project's to-do list. |
+| **Key choice** | Nothing goes into a project without my approval, and then only into its to-do list, never into code. I used an existing agent as the foundation instead of writing my own, and kept the news radar separate (adapted from the GPL-3.0 TrendRadar) so a failure stays smaller. Text from web pages is read as data, never followed as instructions. |
+| **Results** | First 5 triage runs (6–13 Dec 2026): 57 candidate to-dos, each naming a project, a source and what to check. On 13 Dec two approved code to-dos went the whole way: changed by AI workers, accepted by me, pushed. The same day, 11 candidates got a risk check from two models: 5 cleared by both, 6 flagged by one, none locked. |
+| **My part, AI's part** | AI coding agents (mostly Claude Code) wrote the skills and scripts. I set the rules and the privacy boundaries, and every item is approved or rejected by me. The matching is a model's judgement, so it only suggests: where I have already chosen a home for an idea, the model gives its own view and both answers sit side by side. |
+| **What went wrong, and limits** | The first full loop showed a gap on 7 Dec: two actions it filed as GitHub issues sat untouched for six days, because project sessions read their status file, not issues. Limits: one user, me; whether its suggestions for where an idea belongs are right will only be known after a two-week comparison. |
+| **Tools** | Hermes Agent · TrendRadar · Notion · Claude Code · Claude Haiku |
 
 <a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the project"></a>
 
