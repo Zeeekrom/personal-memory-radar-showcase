@@ -9,12 +9,12 @@ Each morning one brief arrives: the first half is yesterday's progress across tw
 | | |
 |---|---|
 | **Problem** | News, papers and security advisories arrive every day while several projects run at once. Read separately, outside signals are forgotten as soon as they are read, and ideas sink once they are written down. |
-| **What I built** | A daily brief built on the open-source Hermes Agent (MIT; memory, scheduled jobs and tool connections come with it), with my own skills and scripts on top: it compares what is new with each project and lists numbered candidate to-dos, and the ones I approve are written into that project's to-do list. |
-| **Key choice** | Nothing goes into a project without my approval, and then only into its to-do list, never into code. I used an existing agent as the foundation instead of writing my own, and kept the news radar separate (adapted from the GPL-3.0 TrendRadar) so a failure stays smaller. Text from web pages is read as data, never followed as instructions. |
+| **What I built** | A daily brief, written as my own skills and scripts on top of an existing open-source agent: it compares what is new with each project and lists numbered candidate to-dos, and the ones I approve are written into that project's to-do list. |
+| **Key choice** | Nothing goes into a project without my approval, and then only into its to-do list, never into code. I used an existing agent as the foundation instead of writing my own, and kept the news radar separate so a failure stays smaller. Text from web pages is read as data, never followed as instructions. |
 | **Results** | First 5 triage runs (6–13 Dec 2026): 57 candidate to-dos, each naming a project, a source and what to check. On 13 Dec two approved code to-dos went the whole way: changed by AI workers, accepted by me, pushed. The same day, 11 candidates got a risk check from two models: 5 cleared by both, 6 flagged by one, none locked. |
 | **My part, AI's part** | AI coding agents (mostly Claude Code) wrote the skills and scripts. I set the rules and the privacy boundaries, and every item is approved or rejected by me. The matching is a model's judgement, so it only suggests: where I have already chosen a home for an idea, the model gives its own view and both answers sit side by side. |
 | **What went wrong, and limits** | The first full loop showed a gap on 7 Dec: two actions it filed as GitHub issues sat untouched for six days, because project sessions read their status file, not issues. Limits: one user, me; whether its suggestions for where an idea belongs are right will only be known after a two-week comparison. |
-| **Tools** | Hermes Agent · TrendRadar · Notion · Claude Code · Claude Haiku |
+| **Tools** | Hermes Agent (MIT) · TrendRadar (GPL-3.0) · Notion · Claude Code · Claude Haiku |
 
 <a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster of the project"></a>
 
@@ -36,7 +36,7 @@ T7 is a four-layer loop:
 3. **Compare**: decide whether a signal is something to learn, a new project, or a to-do for an existing one;
 4. **Act**: once I approve, write it back into that project.
 
-The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://github.com/NousResearch/hermes-agent) (memory, full-text search, scheduled jobs and MCP come with it), with skills and scripts added on top.
+The foundation is not rebuilt: memory, full-text search, scheduled jobs and MCP come ready-made from an open-source agent, and what I add are the skills and scripts on top. Names and licences are under [Built with](#built-with).
 
 ## What it has produced
 
@@ -67,8 +67,8 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 
 ## Judgement calls
 
-- **No home-grown foundation.** Once Hermes Agent turned up, the half-written four-layer prototype was stopped.
-- **The radar stays separate.** It is adapted from the GPL-3.0 open-source project [TrendRadar](https://github.com/sansan0/TrendRadar); merging it in would cut it off from upstream updates and mix GPL code into an all-rights-reserved repository. Kept apart, a failure also stays smaller.
+- **No home-grown foundation.** Once a mature open-source agent turned up, the half-written four-layer prototype was stopped.
+- **The radar stays separate.** Its open-source base is under a different licence (GPL-3.0, see [Built with](#built-with)); merging it in would cut it off from upstream updates and mix GPL code into an all-rights-reserved repository. Kept apart, a failure also stays smaller.
 - **Know before approving.** Anything that cannot be handed over says why, and the risk check comes before my approval, not after the work is done.
 - **Suggest, don't copy.** When I have already said where an idea belongs, the model still gives its own view: if we agree, its confidence goes up; if not, it writes "you chose X, I suggest Y, because…" and both answers stay side by side. Over the first two weeks I count how often each of us was right before letting anything route itself.
 - **The radar does not guess projects.** It filters news by my interests only and does not judge which project an item fits; matching news to projects happens only in the triage, which reads what each project is actually working on. The radar's model used to tag items "fits these projects" from a fixed category table. That looked like analysis, but it had never seen a single project: drawing the target after the arrow lands. Now the radar's prompt says not to guess projects, and the tag is stripped from what the triage receives.
@@ -83,6 +83,11 @@ The foundation is not rebuilt: it is the MIT-licensed [Hermes Agent](https://git
 
 How it is built, how it runs day to day and what comes next are not on this page; they are shared on request, as a short write-up or a live walk-through on a call. Tell me who you are and what you would like to see: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). If you have run into the same problem, I would also like to hear where you got stuck.
 
-Last updated 19 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
+## Built with
+
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) (MIT): the agent T7 runs on. Memory, full-text search, scheduled jobs and MCP are its work; the skills and scripts for the brief, the triage and the write-back are mine.
+- [TrendRadar](https://github.com/sansan0/TrendRadar) (GPL-3.0): the project the news radar is adapted from. Its code is kept in a separate repository and is not part of this one.
+
+Last updated 20 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 
 © 2026 Personal Memory & Intelligence Loop. All rights reserved; see [LICENSE](LICENSE). Without written permission, nothing in this repository may be copied, republished or adapted. It may not be scraped, bulk-downloaded or used to train or evaluate AI models. Sharing links is welcome. The terms were drafted with AI assistance and have not been reviewed by a lawyer.
