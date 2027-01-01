@@ -6,6 +6,12 @@
 
 One brief arrives every day: progress across the projects, external intelligence matched against them, and a list of candidate to-dos. Only what I approve goes into the project it belongs to; code work goes to an AI worker in [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase).
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="Walkthrough cover: the model fills in a to-do"></a><br>
+  <b><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/">▶ Watch the technical walkthrough</a></b> · 2:53 · narrated, captions available<br>
+  Without the technical detail: <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/">a 1:27 film</a>
+</p>
+
 | | |
 |---|---|
 | **Problem** | News, papers and security advisories arrive every day while several projects run at once. Read separately, outside signals are forgotten as soon as they are read, and ideas sink once they are written down. |
@@ -79,7 +85,7 @@ T7 is a four-layer loop:
 
 As of 20 December 2026: the daily brief runs, and writing approved items back into projects, the hand-over to T5's AI workers and the idea inbox are all in use. Private memory, the document index, reports and configuration stay offline; there is no code here. Part of the T series: [T0 · Technology Lab](https://github.com/Zeeekrom/t0-tech-lab).
 
-How it is built, how it runs day to day and what comes next are not on this page; they are shared on request, as a short write-up or a live walk-through on a call. Tell me who you are and what you would like to see: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). If you have run into the same problem, I would also like to hear where you got stuck.
+The walkthrough follows a single record. The finer detail of how it is built, how it runs day to day and what comes next are not on this page; they are shared on request, as a short write-up or a live walk-through on a call. Tell me who you are and what you would like to see: [message me on LinkedIn](https://www.linkedin.com/in/evan-h-165976301/) or email [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com). If you have run into the same problem, I would also like to hear where you got stuck.
 
 Last updated 31 December 2026. An independent personal study, not affiliated with or endorsed by any vendor named here.
 

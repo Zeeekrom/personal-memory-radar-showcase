@@ -6,6 +6,12 @@
 
 现在每天一封简报：各项目的进度、外部情报和这些项目的对照，最后是候选待办。我点了头的才写进对应的项目；要改代码的，交给 [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) 的 AI 员工。
 
+<p align="center">
+  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="技术讲解封面：模型填好一条待办"></a><br>
+  <b><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/">▶ 看技术讲解</a></b> · 2:53 · 英文旁白，可开字幕<br>
+  不看技术细节：<a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/">1:27 的短片</a>
+</p>
+
 | | |
 |---|---|
 | **问题** | 每天都有 AI 新闻、论文和安全公告，我又同时在做好几条项目线。分开看，外面的信息读完就忘，写下的想法也会沉下去。 |
@@ -79,7 +85,7 @@ T7 要做的是一个四层闭环：
 
 截至 2026 年 12 月 20 日：每日简报在跑，批准后写回项目、交给 T5 的 AI 员工、idea 库都在用。私有的记忆、资料索引、报告和配置都不公开，这里没有代码。属于 T 系列：[T0 · 技术实验室](https://github.com/Zeeekrom/t0-tech-lab/blob/main/README.zh-CN.md)。
 
-怎么搭的、每天怎么跑、下一步打算，不在这一页；申请后可以给一份简短说明，或者通话时现场演示。私信或邮件里说一下你是谁、想看什么：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。你要是碰到过同样的问题，也很想听听你当时卡在哪。
+技术讲解只跟着一条记录走一遍；更细的搭法、每天怎么跑和下一步打算，不在这一页；申请后可以给一份简短说明，或者通话时现场演示。私信或邮件里说一下你是谁、想看什么：[领英私信我](https://www.linkedin.com/in/evan-h-165976301/)，或发邮件到 [yuxianghuang2026@gmail.com](mailto:yuxianghuang2026@gmail.com)。你要是碰到过同样的问题，也很想听听你当时卡在哪。
 
 最后更新于 2026 年 12 月 31 日。这是个人的独立研究，和文中提到的厂商没有关系，也没有得到它们的认可。
 

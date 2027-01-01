@@ -1,0 +1,85 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.946
+Every day, more than a hundred new stories come in: AI news, research, security alerts.
+
+2
+00:00:06.300 --> 00:00:09.958
+Nobody can read them all, and what you do read is gone by lunch.
+
+3
+00:00:10.300 --> 00:00:11.943
+So I built a daily brief.
+
+4
+00:00:12.300 --> 00:00:15.517
+It checks what's new against each of my twenty-odd projects,
+
+5
+00:00:16.300 --> 00:00:21.662
+and emails me a numbered list: what to do, for which project, and where the story came from.
+
+6
+00:00:22.300 --> 00:00:23.582
+Here's a real one.
+
+7
+00:00:24.300 --> 00:00:29.825
+In December, it matched a story about AI on farms to my farm-monitoring project.
+
+8
+00:00:30.300 --> 00:00:34.309
+The suggestion: a short note on why farms are slow to take it up.
+
+9
+00:00:34.800 --> 00:00:36.779
+I said yes. AI wrote it.
+
+10
+00:00:37.300 --> 00:00:42.828
+A second AI, from another company, found a claim the evidence didn't support, and sent it back.
+
+11
+00:00:43.300 --> 00:00:46.922
+It was fixed, I read it, and it was in the project the same day.
+
+12
+00:00:47.300 --> 00:00:50.131
+Nothing goes into a project unless I say yes.
+
+13
+00:00:50.800 --> 00:00:55.659
+And before AI starts a job, two models from different companies check it for risk.
+
+14
+00:00:55.659 --> 00:00:58.433
+If both say no, it's locked, even for me.
+
+15
+00:00:58.800 --> 00:01:03.189
+Early on, two suggestions sat for six days, filed where nobody looked.
+
+16
+00:01:03.800 --> 00:01:07.007
+Now a yes goes straight onto the project's own to-do list.
+
+17
+00:01:07.800 --> 00:01:09.828
+It looks after my own ideas, too.
+
+18
+00:01:10.300 --> 00:01:15.028
+I jot one down, it suggests where it belongs, and sends it there once I agree.
+
+19
+00:01:15.800 --> 00:01:17.217
+I use it every day.
+
+20
+00:01:17.217 --> 00:01:19.697
+It does the reading. I make the decisions.
+
+21
+00:01:21.000 --> 00:01:25.102
+That's the short version. There's more on GitHub, and full notes if you ask.

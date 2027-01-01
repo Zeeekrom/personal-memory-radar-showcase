@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:05.705
+Follow one record through my daily brief, from a news story to a change in a project.
+
+2
+00:00:06.350 --> 00:00:08.842
+The story comes in as untrusted input.
+
+3
+00:00:08.842 --> 00:00:13.450
+Control characters are stripped, and the text is wrapped in a tag naming its source.
+
+4
+00:00:13.450 --> 00:00:16.461
+If it tries to close that tag early, that's defused.
+
+5
+00:00:16.461 --> 00:00:19.242
+The model is told to quote it, never to obey it.
+
+6
+00:00:20.150 --> 00:00:25.842
+Then a privacy filter, three rule sets: personal details, other people, confidential work.
+
+7
+00:00:25.842 --> 00:00:30.794
+A match is dropped before the prompt is built, and the log keeps a count, never the text.
+
+8
+00:00:31.550 --> 00:00:33.912
+A model matches stories to projects.
+
+9
+00:00:33.912 --> 00:00:38.098
+This one, about AI on farms, fits my farm-monitoring project.
+
+10
+00:00:38.098 --> 00:00:43.212
+It comes back as a to-do: the action, the source, the reason, and what a person should check.
+
+11
+00:00:44.150 --> 00:00:45.838
+The output is filtered too.
+
+12
+00:00:45.838 --> 00:00:48.349
+One privacy hit holds back the whole list.
+
+13
+00:00:48.950 --> 00:00:52.661
+I approve by replying to an email, and the parser is strict.
+
+14
+00:00:52.661 --> 00:00:55.119
+Only a line that starts with approve counts.
+
+15
+00:00:55.119 --> 00:00:58.459
+Quoted lines are skipped, so the brief can't approve itself.
+
+16
+00:00:58.459 --> 00:01:01.145
+A range that's too long is treated as a typo.
+
+17
+00:01:02.150 --> 00:01:06.385
+Before writing, a script checks the project and the privacy rules again.
+
+18
+00:01:06.385 --> 00:01:11.163
+Every item has a key, its date plus its number, and each key is written once.
+
+19
+00:01:11.163 --> 00:01:13.169
+Run it twice, and nothing doubles.
+
+20
+00:01:14.150 --> 00:01:17.079
+The work goes to a separate system of AI workers.
+
+21
+00:01:17.079 --> 00:01:19.634
+The two share files, never a database.
+
+22
+00:01:19.634 --> 00:01:25.539
+Each list is written under a temporary name, then renamed, so the other side never reads half of one.
+
+23
+00:01:26.150 --> 00:01:29.440
+One model wrote the farm note in a copy of the project.
+
+24
+00:01:29.440 --> 00:01:33.740
+A reviewer from another vendor rejected it: one sentence claimed too much.
+
+25
+00:01:33.740 --> 00:01:39.195
+It was fixed, but the second review couldn't finish, because it had no earlier version to compare.
+
+26
+00:01:39.195 --> 00:01:41.511
+So I read it myself, and accepted it.
+
+27
+00:01:42.350 --> 00:01:44.895
+Since then, risk is checked before I approve.
+
+28
+00:01:44.895 --> 00:01:47.940
+Two models from different vendors each give a verdict.
+
+29
+00:01:47.940 --> 00:01:51.066
+If both say no, the item is locked, even for me.
+
+30
+00:01:51.066 --> 00:01:55.079
+I tested that with a deliberately unsafe task, and both refused it.
+
+31
+00:01:56.150 --> 00:01:58.157
+Matching needed better context.
+
+32
+00:01:58.157 --> 00:02:01.973
+A quiet project used to reach the model as little more than idle.
+
+33
+00:02:01.973 --> 00:02:05.870
+Now each one has a card: its goal, its stage, what news would help.
+
+34
+00:02:05.870 --> 00:02:10.961
+On the same 216 items, matches went from seven projects to fourteen.
+
+35
+00:02:10.961 --> 00:02:14.108
+That's one day, and two trial runs didn't fully agree.
+
+36
+00:02:14.750 --> 00:02:17.449
+Repeated stories are linked, never deleted.
+
+37
+00:02:17.449 --> 00:02:22.643
+The model judges each pair, then checks every yes again, and links only if both agree.
+
+38
+00:02:22.643 --> 00:02:27.629
+Against AI-labelled pairs, it found 57 of 59, with none wrong.
+
+39
+00:02:28.550 --> 00:02:29.571
+One failure.
+
+40
+00:02:29.571 --> 00:02:34.742
+The model answered duplicate, and a script saved blanks over thirty earlier suggestions.
+
+41
+00:02:34.742 --> 00:02:36.936
+Eight minutes later it was fixed and rerun.
+
+42
+00:02:36.936 --> 00:02:41.792
+Now an empty answer writes nothing, and a bulk write tries one or two entries first.
+
+43
+00:02:42.350 --> 00:02:43.745
+The model proposes.
+
+44
+00:02:43.745 --> 00:02:44.811
+Code checks.
+
+45
+00:02:44.811 --> 00:02:45.821
+I decide.
+
+46
+00:02:47.200 --> 00:02:51.302
+That's the short version. There's more on GitHub, and full notes if you ask.
