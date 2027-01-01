@@ -7,7 +7,7 @@
 One brief arrives every day: progress across the projects, external intelligence matched against them, and a list of candidate to-dos. Only what I approve goes into the project it belongs to; code work goes to an AI worker in [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase).
 
 <p align="center">
-  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="Walkthrough cover: the model fills in a to-do"></a><br>
+  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="Walkthrough cover: how it works, line by line"></a><br>
   <b><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/">▶ Watch the technical walkthrough</a></b> · 2:53 · narrated, captions available<br>
   Without the technical detail: <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/">a 1:27 film</a>
 </p>

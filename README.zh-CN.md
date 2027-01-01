@@ -7,7 +7,7 @@
 现在每天一封简报：各项目的进度、外部情报和这些项目的对照，最后是候选待办。我点了头的才写进对应的项目；要改代码的，交给 [T5](https://github.com/Zeeekrom/agentops-devops-lab-showcase/blob/main/README.zh-CN.md) 的 AI 员工。
 
 <p align="center">
-  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="技术讲解封面：模型填好一条待办"></a><br>
+  <a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/"><img src="walkthrough/preview.jpg" width="720" alt="技术讲解封面：怎么运作，逐行讲"></a><br>
   <b><a href="https://zeeekrom.github.io/personal-memory-radar-showcase/walkthrough/">▶ 看技术讲解</a></b> · 2:53 · 英文旁白，可开字幕<br>
   不看技术细节：<a href="https://zeeekrom.github.io/personal-memory-radar-showcase/film/">1:27 的短片</a>
 </p>
